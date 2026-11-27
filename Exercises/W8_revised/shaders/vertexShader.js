@@ -5,7 +5,7 @@ export default `
 
   // ======== TASK 3a ========
   // add the vertex color attribute (a vec4: r, g, b, a)
-  // TODO ...
+  attribute vec4 aVertexColor;
   // ====== END TASK 3a ======
 
   // uniforms: inputs with one value for the whole mesh. main.js sets them in Task 1b.
@@ -45,7 +45,7 @@ export default `
 
     // ======== TASK 3a ========
     // TODO: use the vertex color instead of the constant grey
-    vColor = vec4(0.3, 0.3, 0.3, 1.0) * (diffuseIntensity + ambientIntensity);
+    vColor = aVertexColor * (diffuseIntensity + ambientIntensity);
     // ====== END TASK 3a ======
     
     // make sure we don't overshoot
